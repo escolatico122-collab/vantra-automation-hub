@@ -34,7 +34,7 @@ function assert(condition, message) {
   if (!condition) throw new Error(message);
 }
 
-function validateRecipe(recipe, fileName, knownIds) {
+export function validateRecipe(recipe, fileName, knownIds) {
   assert(recipe && typeof recipe === 'object' && !Array.isArray(recipe), `${fileName}: root must be an object`);
 
   const required = [
@@ -121,7 +121,9 @@ async function main() {
   console.log(`\nValidated ${files.length} automation recipe(s).`);
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}
