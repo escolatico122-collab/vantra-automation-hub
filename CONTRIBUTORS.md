@@ -8,6 +8,9 @@ After a contributor's first merged pull request, add one row containing their Gi
 
 | Contributor | Contribution | Pull request |
 |---|---|---|
+| HereIsMuhammad | macOS and Linux setup guide | #21 |
+| Tahazargar | Brazilian Portuguese translation | #22 |
+| Aakriti380 | Automated tests for duplicate recipe IDs | #23 |
 | _Your GitHub username could be here_ | Choose an open `good first issue` | — |
 
 ## What counts as a contribution
